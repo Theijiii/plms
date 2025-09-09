@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import express from 'express';
 import mysql from 'mysql2/promise';
 import cors from 'cors';
@@ -99,3 +100,28 @@ router.get('/applications', async (req, res) => {
 });
 
 export default router;
+=======
+import { useEffect, useState } from "react";
+
+export default function BusinessPermit() {
+  const [applications, setApplications] = useState([]);
+
+  useEffect(() => {
+    fetch("/api/businesspermit/applications")
+      .then(res => res.json())
+      .then(setApplications)
+      .catch(err => console.error("Business Permit Service error:", err));
+  }, []);
+
+  return (
+    <div>
+      <h1>Business Permit Applications</h1>
+      <ul>
+        {applications.map(a => (
+          <li key={a.id}>{a.applicant} - {a.status}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+>>>>>>> recover-stash

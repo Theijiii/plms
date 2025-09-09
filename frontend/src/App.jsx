@@ -1,7 +1,12 @@
 
+<<<<<<< HEAD
 import { Routes, Route, Navigate } from "react-router-dom"
 import UserLayout from "./layouts/UserLayout"
 import AdminLayout from "./layouts/AdminLayout"
+=======
+import Dashboard from './pages/Dashboard'
+import Module2 from './pages/Module2'
+>>>>>>> recover-stash
 
 // User Pages
 import UserDashboard from "./pages/user/UserDashboard"

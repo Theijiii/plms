@@ -10,7 +10,11 @@ app.use(express.json());
 app.use("/admin/businesspermit", createProxyMiddleware({
   target: "http://localhost:3001",
   changeOrigin: true,
+<<<<<<< HEAD
   pathRewrite: { "^/admin/businesspermit": "" }
+=======
+  pathRewrite: { '^/businesspermit': '' }
+>>>>>>> recover-stash
 }));
 
 app.use("/user/businesspermit", createProxyMiddleware({
@@ -51,6 +55,7 @@ app.use("/admin/barangaypermit", createProxyMiddleware({
   pathRewrite: { "^/admin/barangaypermit": "/admin" }
 }));
 
+<<<<<<< HEAD
 
 
 app.use("/user/barangaypermit", createProxyMiddleware({
@@ -64,6 +69,12 @@ app.use("/admin/permittracker", createProxyMiddleware({
   target: "http://localhost:3005",
   changeOrigin: true,
   pathRewrite: { "^/admin/permittracker": "/admin" }
+=======
+app.use("/permittracker", createProxyMiddleware({
+  target: "http://localhost:3005",
+  changeOrigin: true,
+  pathRewrite: { '^/permittracker': '' }
+>>>>>>> recover-stash
 }));
 
 app.use("/user/permittracker", createProxyMiddleware({
@@ -76,5 +87,10 @@ app.use("/user/permittracker", createProxyMiddleware({
 // -------------------- START API GATEWAY --------------------
 const PORT = 5000;
 app.listen(PORT, () => {
+<<<<<<< HEAD
   console.log(` API Gateway running on port ${PORT}`);
 });
+=======
+  console.log(`API Gateway running on port ${PORT}`);
+});
+>>>>>>> recover-stash
